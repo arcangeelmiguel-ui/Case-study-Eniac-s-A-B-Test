@@ -116,9 +116,7 @@ A high CTR alone is not sufficient. Retention metrics were evaluated in parallel
 ## 7. Repository Structure
 
 ```text
-├── eniac_a.csv
-├── eniac_b.csv
-├── eniac_c.csv
-├── eniac_d.csv
+├── DataEniac.csv
+├── Presentation.pdf
 ├── notebook.ipynb      # Full analysis: Welch, Chi-Squared, Bonferroni
 └── README.md
