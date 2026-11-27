@@ -1,4 +1,4 @@
-# ENIAC × MAGIST
+# ENIAC
 ### A/B Testing & Statistical Decision-Making
 
 > Data-driven decision on which homepage banner to keep live.
@@ -9,7 +9,6 @@
 ## 1. Executive Summary
 
 **Client:** ENIAC — E-commerce for computers & electronics  
-**Partner:** MAGIST  
 **Objective:** Identify the homepage banner with the highest conversion performance.
 
 Four banner variations were tested in a controlled experiment. The decision was based not only on Click-Through Rate, but also on user retention metrics.
